@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/2232/2232688.png"
+    />
+    <title>Course Details | Go Study</title>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="details.html">Course Details</a>
+    </nav>
+
+    <div class="container">
+      <h1>Explore Our Courses</h1>
+
+      <!-- Computer Science -->
+      <div id="cs" class="category-section">
+        <h2 class="category-title">Computer Science</h2>
+        <div class="course-card">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+            class="course-img"
+          />
+          <div>
+            <h3>Advanced Web Development</h3>
+            <p>
+              Build scalable applications using HTML5, CSS3, and JavaScript.
+            </p>
+
+            <ul class="learning-outcomes">
+              <li>Build responsive websites</li>
+              <li>Use JavaScript for interactivity</li>
+              <li>Deploy web applications</li>
+            </ul>
+
+            <p><strong>Instructor:</strong> Dr. Khalid Ahmed</p>
+            <p class="price-tag">500 SAR</p>
+
+            <input
+              type="checkbox"
+              class="course-sel"
+              data-name="Web Development"
+              value="500"
+            />
+            Select to Enroll
+          </div>
+        </div>
+      </div>
+
+      <!-- Business -->
+      <div id="biz" class="category-section">
+        <h2 class="category-title">Business Management</h2>
+        <div class="course-card">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500"
+            class="course-img"
+          />
+          <div>
+            <h3>Digital Marketing Strategy</h3>
+            <p>
+              Learn how to grow businesses using modern SEO and Social Media
+              tools.
+            </p>
+
+            <ul class="learning-outcomes">
+              <li>Understand SEO fundamentals</li>
+              <li>Create effective marketing campaigns</li>
+              <li>Analyze audience and performance</li>
+            </ul>
+
+            <p><strong>Instructor:</strong> Prof. Sarah Wayne</p>
+            <p class="price-tag">450 SAR</p>
+
+            <input
+              type="checkbox"
+              class="course-sel"
+              data-name="Digital Marketing"
+              value="450"
+            />
+            Select to Enroll
+          </div>
+        </div>
+      </div>
+
+      <!-- Design -->
+      <div id="design" class="category-section">
+        <h2 class="category-title">Graphic Design</h2>
+        <div class="course-card">
+          <img
+            src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=500"
+            class="course-img"
+          />
+          <div>
+            <h3>UI/UX Design Essentials</h3>
+            <p>Master Adobe XD and Figma to create stunning user interfaces.</p>
+
+            <ul class="learning-outcomes">
+              <li>Design user-friendly interfaces</li>
+              <li>Create wireframes and prototypes</li>
+              <li>Use Figma and Adobe XD tools</li>
+            </ul>
+
+            <p><strong>Instructor:</strong> Eng. Omar Ali</p>
+            <p class="price-tag">400 SAR</p>
+
+            <input
+              type="checkbox"
+              class="course-sel"
+              data-name="UI/UX Design"
+              value="400"
+            />
+            Select to Enroll
+          </div>
+        </div>
+      </div>
+
+      <!-- Language -->
+      <div id="lang" class="category-section">
+        <h2 class="category-title">Language Learning</h2>
+        <div class="course-card">
+          <img
+            src="https://png.pngtree.com/background/20240411/original/pngtree-learn-english-written-on-whiteboard-teaching-concept-education-photo-picture-image_8442281.jpg"
+            class="course-img"
+          />
+          <div>
+            <h3>English for Beginners</h3>
+            <p>
+              Improve your speaking and writing skills for professional
+              environments.
+            </p>
+
+            <ul class="learning-outcomes">
+              <li>Improve speaking confidence</li>
+              <li>Write professional emails</li>
+              <li>Enhance listening skills</li>
+            </ul>
+
+            <p><strong>Instructor:</strong> Mr. Robert Brown</p>
+            <p class="price-tag">300 SAR</p>
+
+            <input
+              type="checkbox"
+              class="course-sel"
+              data-name="English Fluency"
+              value="300"
+            />
+            Select to Enroll
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Development -->
+      <div id="personal" class="category-section">
+        <h2 class="category-title">Personal Development</h2>
+        <div class="course-card">
+          <img
+            src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500"
+            class="course-img"
+          />
+          <div>
+            <h3>Mastering Productivity</h3>
+            <p>
+              Time management and goal-setting strategies for personal growth.
+            </p>
+
+            <ul class="learning-outcomes">
+              <li>Manage time effectively</li>
+              <li>Set and achieve goals</li>
+              <li>Improve daily productivity</li>
+            </ul>
+
+            <p><strong>Instructor:</strong> Dr. Laila Hassan</p>
+            <p class="price-tag">200 SAR</p>
+
+            <input
+              type="checkbox"
+              class="course-sel"
+              data-name="Productivity"
+              value="200"
+            />
+            Select to Enroll
+          </div>
+        </div>
+      </div>
+
+      <div class="action-wrapper">
+        <button onclick="saveAndGo()" class="btn-next">
+          Confirm & Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

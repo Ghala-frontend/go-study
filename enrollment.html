@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/2232/2232688.png"
+    />
+    <title>Enrollment | Go Study</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="invoice-box">
+        <h2>Enrollment Confirmation</h2>
+
+        <div id="summaryArea" class="summary-text"></div>
+
+        <hr />
+
+        <p class="total-label">Total Price to Pay:</p>
+        <div class="total-val"><span id="totalPrice">0</span> SAR</div>
+
+        <div class="navigation-links">
+          <a href="index.html" class="home-link">Back to Home Page</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      // عند تحميل الصفحة، تقوم الدالة بملء البيانات في الأماكن المخصصة أعلاه
+      window.onload = loadSummary;
+    </script>
+  </body>
+</html>
